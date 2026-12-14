@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LiveTranslator fork: overrides upstream resources (see sourceSets in app/build.gradle). -->
+<resources>
+    <string name="app_name" translatable="false">LiveTranslator</string>
+    <color name="ic_launcher_background_live">#1565C0</color>
+</resources>

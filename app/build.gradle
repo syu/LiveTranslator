@@ -28,7 +28,8 @@ android {
     //compileSdkVersion 33  //33
     ndkVersion "28.0.12674087"
     defaultConfig {
-        applicationId "nie.translator.rtranslator"
+        // LiveTranslator fork: own application id so it installs next to the official RTranslator
+        applicationId "io.github.syu.livetranslator"
         targetSdkVersion 36   //32
         compileSdk 36
         versionName '3.0.0-beta2'
@@ -108,6 +109,12 @@ android {
         resolutionStrategy.force "com.android.support:support-annotations:$supportLibraryVersion"
     }
     productFlavors {
+    }
+    // LiveTranslator fork: app name and launcher icon overrides live in src/fork/res.
+    // Build-type resources take priority over main, so upstream res files stay untouched.
+    sourceSets {
+        debug.res.srcDirs += 'src/fork/res'
+        release.res.srcDirs += 'src/fork/res'
     }
     externalNativeBuild {
         cmake {
