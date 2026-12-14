@@ -1,3 +1,19 @@
+# LiveTranslator: a personal fork of RTranslator
+
+This fork aims to **listen to live speech, translate it offline, and speak the translation into headphones** in near real time, with the phone in a pocket.
+
+- Main direction: Romanian → English.
+- Fully offline at runtime. Personal, non-commercial use.
+- Planned changes to WalkieTalkie mode:
+  - keep listening while the translation is spoken;
+  - use the Bluetooth headset mic;
+  - one-way "listen" mode;
+  - direct Whisper ro → en translation.
+
+Work happens on the `live-headset` branch. This fork is not affiliated with the original project. The original RTranslator README follows.
+
+---
+
 <img src="https://github.com/niedev/RTranslator/blob/v2.00/images/logo_beta_cut.png" width="280">
 
 RTranslator is an (<a href='https://github.com/niedev/RTranslator?tab=readme-ov-file#libraries-and-models'>almost</a>) open-source, free, and offline real-time translation app for Android.
